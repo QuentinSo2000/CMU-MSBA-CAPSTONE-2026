@@ -1,0 +1,6 @@
+# R Dependencies
+# Install in R console with: install.packages(c("arrow", "mclust", "cluster"))
+
+arrow       # Parquet file I/O
+mclust      # Gaussian Mixture Model-based clustering
+cluster     # Silhouette analysis and cluster validation

@@ -1,0 +1,59 @@
+# ============================================
+# NDA-Protected Data Files — DO NOT COMMIT
+# ============================================
+
+# Raw data (all CSVs from RBC)
+data_raw/
+*.csv
+
+# Processed/intermediate data (contains derived client info)
+data_processed/
+*.parquet
+!outputs/aggregate_data/*.parquet
+
+# Campaign intermediate data
+campaign/*.parquet
+
+# ============================================
+# General ignores
+# ============================================
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Temp files
+*.tmp
+*.bak
+*.log
